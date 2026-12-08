@@ -1,0 +1,25 @@
+.gitignore
+  h_7e2224aaa2048a 40-41
+  s_432c6db990e524::t_84b940ad21692e 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "a42c1aae455ddf4471f40dbb6d9eaeea79ab84b3",
+  "prompts": {},
+  "humans": {
+    "h_7e2224aaa2048a": {
+      "author": "lly <529535987@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_432c6db990e524": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f4f-304c-7271-a5fe-de072e006e50",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "lly <529535987@qq.com>"
+    }
+  }
+}
